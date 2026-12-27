@@ -1,0 +1,13 @@
+# Mirror Studio Dependencies & Build
+node_modules/
+out/
+dist/
+.DS_Store
+Thumbs.db
+*.log
+.env
+*.p12
+*.pfx
+*.cer
+*.key
+*.provisionprofile

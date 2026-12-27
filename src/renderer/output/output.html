@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob: mediastream:; font-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self';" />
+  <title>Mirror Studio Output</title>
+  <link rel="stylesheet" href="./output.css" />
+</head>
+<body>
+  <div id="output-root" class="output-root">
+    <!-- Idle Standby View -->
+    <section id="view-idle" class="view-idle">
+      <div class="idle-card">
+        <img src="../../../assets/branding/logo.svg" alt="Mirror Studio" class="idle-logo" />
+        <h1>Mirror Studio Output</h1>
+        <p>Ready for Teleprompter or Screen Mirroring.<br />Start a session from the main control window.</p>
+      </div>
+    </section>
+
+    <!-- Teleprompter View -->
+    <section id="view-teleprompter" class="view-teleprompter hidden">
+      <div id="tp-transform-layer" class="tp-transform-layer">
+        <div id="tp-viewport" class="tp-viewport">
+          <div id="tp-content" class="tp-content"></div>
+        </div>
+      </div>
+      <div id="tp-guide-line" class="tp-guide-line" aria-hidden="true"></div>
+      <div id="tp-countdown" class="tp-countdown hidden" aria-live="assertive"></div>
+    </section>
+
+    <!-- Screen Mirroring View -->
+    <section id="view-mirror" class="view-mirror hidden">
+      <div id="mirror-transform-layer" class="mirror-transform-layer">
+        <video id="mirror-video" autoplay playsinline muted></video>
+      </div>
+      <div id="mirror-error" class="mirror-error hidden">
+        <div class="mirror-error-card">
+          <h2>Screen Capture Unavailable</h2>
+          <p id="mirror-error-message">Unable to start capture.</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script type="module" src="./output.js"></script>
+</body>
+</html>
