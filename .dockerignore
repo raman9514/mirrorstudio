@@ -1,0 +1,14 @@
+node_modules/
+out/
+dist/
+.git/
+.github/
+.DS_Store
+Thumbs.db
+*.log
+.env
+*.p12
+*.pfx
+*.cer
+*.key
+*.provisionprofile
